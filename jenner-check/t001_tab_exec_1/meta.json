@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_tab_exec_1",
+  "source_file": "SAS_credit_analysis.sas",
+  "source_blob_sha": "4318059cb79c6e2024228841d1678806be20dbce",
+  "source_commit": "30addd49df774fa3dadc2626926265fecb16b292",
+  "notes": "Lines 14-130 of SAS_credit_analysis.sas: builds the tabela_a/b/c/d card-and-invoice tables from inline DATALINES, then reproduces the tab_exec_1 PROC SQL join+aggregation (sum/avg of valor_fatura per client) exactly as written. Only edit: original wrote outputs to an external USER libname pointed at a local disk path (libname USER '/user/dataanalysis/SAS_CODES/ALISON'); this bundle keeps everything in WORK so it runs standalone. Added a trailing PROC PRINT to surface the result. Table data, SQL logic and column names are unchanged from the source script."
+}

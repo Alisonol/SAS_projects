@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-21T06:14:42Z",
+  "_captured_run_id": "r_8ecde691fc7b4efea78f6a393f86ee7a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.tabela_a (11 rows, 2 columns).",
+    "NOTE: Wrote work.tabela_b (11 rows, 3 columns).",
+    "NOTE: Wrote work.tabela_d (24 rows, 3 columns).",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

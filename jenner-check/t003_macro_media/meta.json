@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_macro_media",
+  "source_file": "SAS_credit_analysis.sas",
+  "source_blob_sha": "4318059cb79c6e2024228841d1678806be20dbce",
+  "source_commit": "30addd49df774fa3dadc2626926265fecb16b292",
+  "notes": "Lines 326-335 of SAS_credit_analysis.sas: the %media(var) macro (PROC MEANS wrapper computing the mean of a variable per anomes_ref class) called as %MEDIA(valor_fatura), run unmodified against the tabela_d DATALINES from the source script. Added a trailing PROC PRINT of the macro's output dataset to surface the result."
+}

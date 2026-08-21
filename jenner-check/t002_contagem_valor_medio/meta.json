@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_contagem_valor_medio",
+  "source_file": "SAS_credit_analysis.sas",
+  "source_blob_sha": "4318059cb79c6e2024228841d1678806be20dbce",
+  "source_commit": "30addd49df774fa3dadc2626926265fecb16b292",
+  "notes": "Lines 145-166 of SAS_credit_analysis.sas: the count(distinct id_cli) + avg(valor_fatura) PROC SQL query, filtered to forma_pagto = 1, run unmodified against the same tabela_a/b/d DATALINES setup used elsewhere in the source script. No logic changes; only the supporting DATALINES tables were carried into this bundle so it is self-contained."
+}
